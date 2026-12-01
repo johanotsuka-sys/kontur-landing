@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Контур — демонстрационный лендинг студии автодетейлинга.">
+    <title>Контур — студия автодетейлинга</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="calculator.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>КОНТУР</a>
+        <nav aria-label="Разделы сайта">
+          <a href="#services">Услуги</a><a href="#faq">Вопросы</a>
+        </nav><a class="button" href="#estimate">Рассчитать цену</a>
+      </div>
+    </header>
+    <main id="top">
+      <section class="hero">
+        <div class="wrap">
+          <p class="eyebrow">Студия автодетейлинга</p>
+          <h1>Уход за авто<br>до деталей</h1>
+          <p>Полировка кузова, защитное покрытие и глубокая чистка салона. Подберите услугу и узнайте примерную стоимость.</p><a class="button" href="#services">Смотреть услуги</a>
+        </div>
+      </section>
+      <section class="section wrap" id="services">
+        <h2>Услуги</h2>
+        <div class="services">
+          <article class="card">
+            <h3>Полировка кузова</h3>
+            <p>Выравниваем блеск и убираем мелкую паутинку на лаке.</p>
+            <strong>от 9 000 ₽</strong><a href="#estimate" data-service="polish">Рассчитать полировку</a>
+          </article>
+          <article class="card">
+            <h3>Керамическое покрытие</h3>
+            <p>Наносим защитный состав, чтобы кузов легче очищался от воды и дорожной грязи.</p>
+            <strong>от 16 000 ₽</strong><a href="#estimate" data-service="ceramic">Рассчитать покрытие</a>
+          </article>
+          <article class="card">
+            <h3>Химчистка салона</h3>
+            <p>Очищаем сиденья, ковролин и панели с учётом материала отделки.</p>
+            <strong>от 7 000 ₽</strong><a href="#estimate" data-service="interior">Рассчитать химчистку</a>
+          </article>
+        </div>
+      </section>
+      <section class="section estimate" id="estimate">
+        <div class="wrap split">
+          <div>
+            <h2>Расчёт стоимости</h2>
+            <p class="sub">Цена зависит от услуги и размера автомобиля. В этом примере используются демонстрационные цены.</p>
+          </div>
+          <form>
+            <label for="service">Услуга</label>
+            <select id="service">
+              <option value="polish">Полировка кузова</option>
+              <option value="ceramic">Керамическое покрытие</option>
+              <option value="interior">Химчистка салона</option>
+            </select>
+            <label for="size">Тип автомобиля</label>
+            <select id="size">
+              <option value="1">Седан или хэтчбек</option>
+              <option value="1.2">Кроссовер</option>
+              <option value="1.4">Крупный внедорожник</option>
+            </select>
+            <div class="total">
+              <span>Ориентир</span><output id="total" for="service size" aria-live="polite">от 9 000 ₽</output>
+            </div>
+          </form>
+        </div>
+      </section>
+      <section class="section wrap" id="faq">
+        <div class="faq">
+          <h2>Частые вопросы</h2>
+          <details>
+            <summary>Чем полировка отличается от керамического покрытия?</summary>
+            <p>Полировка корректирует мелкие дефекты лака. Покрытие наносится на подготовленный кузов и упрощает уход за ним.</p>
+          </details>
+          <details>
+            <summary>Что может изменить итоговую цену?</summary>
+            <p>На стоимость влияют размер машины, состояние лака или салона и объём подготовки.</p>
+          </details>
+          <details>
+            <summary>Поможет ли полировка от глубокой царапины?</summary>
+            <p>Если царапина прошла сквозь лак до краски или грунта, может потребоваться локальный ремонт.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>КОНТУР · Автодетейлинг</span><span>Демонстрационный проект для портфолио</span>
+      </div>
+    </footer>
+  </body>
+</html>
